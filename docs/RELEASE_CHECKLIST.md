@@ -33,6 +33,9 @@ release notes; don't tick the boxes here.
 ## Publishing
 
 - [ ] Build the wheel and source distribution from the tagged commit.
+- [ ] Update the version, release date and release URL in `CITATION.cff` and
+      the README citation. Record the tagged commit once its hash is known.
+      If the release has an archival DOI, use its version-specific DOI.
 - [ ] Verify the artifact hashes and attach them to the GitHub release.
 - [ ] Publish to GitHub, the Python package index, and any skill directory as
       separate steps.

@@ -290,6 +290,16 @@ there. As a last fallback, open the `.ghclip` as UTF-8 text, copy the whole XML
 document and paste it onto the canvas. Don't double-click it; it isn't a
 Grasshopper definition file.
 
+## Citing Ravioli
+
+Burman, C. (2026). *Ravioli (for Grasshopper)* (Version 0.1.0a2) [Computer software].
+[GitHub release](https://github.com/burman-work/ghravioli/releases/tag/v0.1.0a2).
+
+Use **Cite this repository** on GitHub to copy an APA or BibTeX citation.
+The [citation metadata](https://github.com/burman-work/ghravioli/blob/main/CITATION.cff)
+identifies the release and its source commit. If you used a development snapshot,
+record the commit you used.
+
 ## Licence and support
 
 Ravioli is released under the [MIT licence](https://github.com/burman-work/ghravioli/blob/main/LICENSE). You can use, change and

@@ -50,6 +50,12 @@ class PackagingTestCase(unittest.TestCase):
             with self.subTest(required=required):
                 self.assertIn(required, manifest)
 
+    def test_distribution_provides_a_citation_for_the_packaged_release(self) -> None:
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertTrue((ROOT / "CITATION.cff").is_file())
+        self.assertIn(f"/releases/tag/v{ghravioli.__version__}", readme)
+        self.assertIn("CITATION.cff", readme)
+
     def test_internal_agent_plans_are_not_tracked_for_distribution(self) -> None:
         plans = ROOT / "docs" / "plans"
         self.assertEqual(list(plans.rglob("*")) if plans.exists() else [], [])

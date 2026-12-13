@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Ravioli in your research, please cite the software version you used."
+type: software
+title: "Ravioli (for Grasshopper)"
+authors:
+  - given-names: Christopher
+    family-names: Burman
+version: "0.1.0a2"
+date-released: 2026-10-08
+commit: 671b25405eb6009b9a6219d4f93ad4049159091c
+repository-code: "https://github.com/burman-work/ghravioli"
+url: "https://github.com/burman-work/ghravioli/releases/tag/v0.1.0a2"
+license: MIT
+abstract: >-
+  Ravioli is an agent skill and command-line tool for authoring Python components
+  for Rhino 8 Grasshopper. A Python file supplies the computation and a TOML
+  manifest describes ports, controls and canvas layout. The tool validates these
+  files, builds a clipboard archive and lets a reader inspect the embedded source
+  before pasting the component into Grasshopper.
